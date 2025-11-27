@@ -1,0 +1,186 @@
+/* Global Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+/* Container */
+#container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #003366;
+  color: white;
+  padding: 15px 20px;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+.logotext {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.header-links {
+  display: flex;
+  gap: 15px;
+}
+
+.header-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.header-link:hover {
+  text-decoration: underline;
+}
+
+.account-info {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Content */
+#content {
+  padding: 20px;
+}
+
+.dashboard-container {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.post-button {
+  background: #003366;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.post-button:hover {
+  background: #002244;
+}
+
+/* Job Listings */
+.job-list {
+  list-style: none;
+  padding: 0;
+}
+
+.job-item {
+  background: #f9f9f9;
+  padding: 15px;
+  margin: 10px 0;
+  border-left: 4px solid #003366;
+  border-radius: 5px;
+}
+
+.applicant-list {
+  list-style: none;
+  padding-left: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+/* Footer (Reduced Size) */
+#footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #003366;
+  color: white;
+  padding: 10px; /* Reduced padding */
+  font-size: 12px; /* Smaller font */
+  margin-top: 130px;
+}
+
+.footertext {
+  font-size: 12px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 8px;
+}
+
+.socialmediaicons {
+  width: 20px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.socialmediaicons:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header-links {
+    margin-top: 10px;
+  }
+
+  #footer {
+    flex-direction: column;
+    text-align: center;
+    padding: 8px 15px;
+  }
+
+  .social-icons {
+    margin-top: 5px;
+  }
+}
+
+.applicant-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.interview-button {
+  background-color: #ffc107;
+  color: #000;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.interview-button:hover {
+  background-color: #e0a800;
+}
